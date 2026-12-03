@@ -1,0 +1,1 @@
+selenium>=4.20.0\nbehave>=1.2.6\nwebdriver-manager>=4.0.1\nallure-behave>=2.13.5\npylint>=3.0.0\n
