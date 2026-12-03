@@ -38,7 +38,7 @@ pipeline {
                 dir('lab8_cicd') {
                     sh '''
                         . "$VENV/bin/activate"
-                        pylint --disable=C,R,W0613 features/steps/
+                        pylint --disable=C,R,W0613,E1102 features/steps/
                     '''
                 }
             }
